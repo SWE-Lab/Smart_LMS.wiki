@@ -5,7 +5,9 @@
 <h2 style="padding:3px;background-color:#1f242a;color:#a9e031;text-align:center;">
 **GROUP INFO**
 </h2>
+
 \==
+
 | **Member Names**       | **Roll No.** |
 | ---------------------- | ------------ |
 | **Debanjan Dhar**      | **123**      |
@@ -13,7 +15,9 @@
 | **Aniket Das**         | **159**      |
 | **Angshuman Sengupta** | **160**      |
 |                        |              |
+
 \==
+
 <h2 style="padding:3px;background-color:#1f242a;color:#a9e031;text-align:center;">
 **PROBLEM STATEMENT**
 </h2>
