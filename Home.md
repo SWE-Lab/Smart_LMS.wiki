@@ -1,7 +1,7 @@
 <center style="font-size:60px;font-family:Righteous;">
 **<big>SMART LIBRARY MANAGEMENT</big>**
 </center>
-![](https://softwareengteam.page.link/coverpic)
+![](https://raw.githubusercontent.com/SWE-Lab/Smart_LMS/main/screenshot/Loading.png)
 <h2 style="padding:3px;background-color:#1f242a;color:#a9e031;text-align:center;">
 **GROUP INFO**
 </h2>
